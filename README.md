@@ -1,3 +1,5 @@
+
+
 ![Biscuits-Banner](/images/128-banner.png?raw=true)
 # Biscuits
 Bites of practice to have with your coffee in the morning.
@@ -43,4 +45,4 @@ An interactive shell will prompt you for your editor of choice, set up a `remote
 
 1. New prompts should be in their own folder in the `prompts/` directory.
 2. The prompt itself should be in a .js file named `prompt.js`. The function should be exported via CommonJS for testing purposes.
-3. Write tests for a particular prompt in the `spec/` directory
+3. Write tests for a particular prompt in the `specs/` directory
